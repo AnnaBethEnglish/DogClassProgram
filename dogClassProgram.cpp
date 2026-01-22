@@ -2,7 +2,8 @@
 // AnnaBeth English
 // Data Structures
 // 1/15/26
-
+/* This program gets the information of a person's dog (name, age, and breed)
+and then uses a setter to update the dog's age after 1 year.*/
 
 #include <iostream>
 #include <string>
